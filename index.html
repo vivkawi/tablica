@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let tablica = [
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100),
+        Math.floor(Math.random() * 100)
+    ];
+    console.log("Tablica:", tablica);
+
+    console.log("8 element:", tablica[7]);
+
+    tablica.sort((a, b) => b - a);
+    console.log("Posortowana:", tablica);
+
+    tablica.pop();
+
+    let losowa = Math.floor(Math.random() * 100);
+    tablica.unshift(losowa > 69 ? "secretInput" : losowa);
+
+    let i = tablica.length - 1;
+    [tablica[i], tablica[i - 1]] = [tablica[i - 1], tablica[i]];
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
